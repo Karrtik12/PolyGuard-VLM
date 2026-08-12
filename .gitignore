@@ -1,0 +1,18 @@
+# Python / Virtual Environment
+polyguard_env/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# IDE / OS specific
+.DS_Store
+.vscode/
+.idea/
+
+# Testing & Logs
+.pytest_cache/
+*.log
