@@ -64,7 +64,7 @@ Instead of relying on static keyword blocklists (which fail across low-resource 
 
 ## 3. Tech Stack
 
-- **Language & Core:** Python 3.11+, PyTorch 2.3+
+- **Language & Core:** Python 3.11+ / Python 3.14 (Verified on Python 3.14.6), PyTorch 2.3+
 - **Multilingual Text Encoder:** Hugging Face `sentence-transformers/LaBSE`
 - **Graph Neural Network / Topology:** NetworkX, PyTorch Geometric (PyG), Scikit-Learn (KernelDensity)
 - **API Framework:** FastAPI, Uvicorn, Pydantic v2, Python-Multipart
@@ -90,7 +90,7 @@ PolyGuard-VLM/
 ## 5. Quick Start Guide
 
 ### Prerequisites
-- Python 3.10 or higher
+- Python 3.11+ / Python 3.14 (Tested & verified on Python 3.14.6)
 - Git
 
 ### Installation
