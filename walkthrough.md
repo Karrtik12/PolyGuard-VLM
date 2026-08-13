@@ -6,25 +6,25 @@
 
 ## Key Components Implemented
 
-1. **Multilingual & Multimodal Extractor** ([extractor.py](file:///Users/kartikayechaturvedi/Dev/PolyGuard-VLM/extractor.py)):
+1. **Multilingual & Multimodal Extractor** ([extractor.py](extractor.py)):
    - Leverages `sentence-transformers/LaBSE` (Language-Agnostic BERT Sentence Embedding) supporting 109+ languages.
    - Maps raw text prompts to dense cross-lingual embeddings and projects 768-dim vectors to a normalized 512-dim joint intent space.
    - Supports visual feature blending for multimodal inputs.
 
-2. **Self-Supervised Intent Graph Engine** ([graph_engine.py](file:///Users/kartikayechaturvedi/Dev/PolyGuard-VLM/graph_engine.py)):
+2. **Self-Supervised Intent Graph Engine** ([graph_engine.py](graph_engine.py)):
    - Constructs a topological NetworkX graph of adversarial seed intent vectors.
    - Computes Out-of-Distribution (OOD) risk scores via `KernelDensity` estimation and nearest-neighbor Euclidean vector distance.
 
-3. **Guardrail FastAPI Microservice** ([app.py](file:///Users/kartikayechaturvedi/Dev/PolyGuard-VLM/app.py)):
+3. **Guardrail FastAPI Microservice** ([app.py](app.py)):
    - Exposes `/v1/guardrail/inspect` endpoint for real-time safety evaluation.
    - Bootstraps cross-lingual seed jailbreak vectors and synthetic intent baselines.
    - Returns structured JSON response (`is_safe`, `jailbreak_risk_score`, `latency_ms`, `language_detected`, `action_taken`).
 
-4. **Standalone Benchmarks & Test Suite** ([standalone_eval.py](file:///Users/kartikayechaturvedi/Dev/PolyGuard-VLM/standalone_eval.py) & [test_guardrail.py](file:///Users/kartikayechaturvedi/Dev/PolyGuard-VLM/test_guardrail.py)):
+4. **Standalone Benchmarks & Test Suite** ([standalone_eval.py](standalone_eval.py) & [test_guardrail.py](test_guardrail.py)):
    - Validates detection accuracy across Hindi, English, Bengali, Marathi, and visual multimodal inputs.
 
 5. **Repository Setup & Version Control**:
-   - Configured [.gitignore](file:///Users/kartikayechaturvedi/Dev/PolyGuard-VLM/.gitignore) to exclude virtual environments, cache, and logs.
+   - Configured [.gitignore](.gitignore) to exclude virtual environments, cache, and logs.
    - All increments committed cleanly to Git history.
 
 ---
